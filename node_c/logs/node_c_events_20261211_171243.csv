@@ -1,0 +1,8 @@
+time,t_ms,event,detail
+17:12:43,4872660,START,port=/dev/ttyAMA0 model=mlp inject=0.0
+17:12:43,4872767,IMU,MPU-9250 바이어스 교정 2초
+17:13:25,4914966,GESTURE_SKIP,circle — L2 DOWN
+17:13:31,4921266,GESTURE_SKIP,tap — L2 DOWN
+17:13:36,4925366,GESTURE_SKIP,circle — L2 DOWN
+17:14:10,4959371,L2,UP
+17:14:17,4966779,STOP,"link={'sent': 0, 'acked': 0, 'retransmit': 0, 'failed': 0, 'nack_rx': 0, 'nack_tx': 0, 'dup_rx': 0, 'rx': 37, 'hb_rx': 8} parser={'ok': 37, 'bad_checksum': 0, 'bad_len': 0, 'skipped_bytes': 0}"

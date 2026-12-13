@@ -1,0 +1,22 @@
+{
+  "n_packets": 100,
+  "corrupt_prob": 0.1,
+  "modes": [
+    "bitflip",
+    "bytedel",
+    "header"
+  ],
+  "first_try_corrupted": 7,
+  "all_corrupted_frames": 11,
+  "corrupted_by_mode": {
+    "bitflip": 6,
+    "bytedel": 0,
+    "header": 5,
+    "cancel": 0
+  },
+  "delivered": 99,
+  "failed": 1,
+  "retransmits": 8,
+  "nack_received": 6,
+  "link_failed": 1
+}

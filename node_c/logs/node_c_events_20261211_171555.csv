@@ -1,0 +1,19 @@
+time,t_ms,event,detail
+17:15:55,5065264,START,port=/dev/ttyAMA0 model=mlp inject=0.0
+17:15:56,5065370,IMU,MPU-9250 바이어스 교정 2초
+17:15:56,5065384,L2,UP
+17:16:13,5082833,GESTURE_TX,shake p=1.00 seq=18 by key
+17:16:13,5083187,SEND_FAIL,GESTURE seq=18 (재전송 2회 후 ACK 없음)
+17:16:41,5111114,GESTURE_TX,tap p=1.00 seq=47 by key
+17:16:42,5111450,SEND_FAIL,GESTURE seq=47 (재전송 2회 후 ACK 없음)
+17:17:05,5134969,GESTURE_TX,circle p=0.99 seq=72 by IMU
+17:17:06,5135308,SEND_FAIL,GESTURE seq=72 (재전송 2회 후 ACK 없음)
+17:17:09,5138569,GESTURE_TX,circle p=0.98 seq=77 by IMU
+17:17:09,5138919,SEND_FAIL,GESTURE seq=77 (재전송 2회 후 ACK 없음)
+17:17:18,5147869,GESTURE_TX,circle p=0.96 seq=87 by IMU
+17:17:18,5148213,SEND_FAIL,GESTURE seq=87 (재전송 2회 후 ACK 없음)
+17:17:32,5161669,GESTURE_TX,shake p=0.95 seq=102 by IMU
+17:17:32,5162013,SEND_FAIL,GESTURE seq=102 (재전송 2회 후 ACK 없음)
+17:17:36,5165969,GESTURE_TX,circle p=1.00 seq=107 by IMU
+17:17:37,5166308,SEND_FAIL,GESTURE seq=107 (재전송 2회 후 ACK 없음)
+17:17:48,5177353,STOP,"link={'sent': 7, 'acked': 0, 'retransmit': 14, 'failed': 7, 'nack_rx': 21, 'nack_tx': 0, 'dup_rx': 0, 'rx': 564, 'hb_rx': 112} parser={'ok': 564, 'bad_checksum': 0, 'bad_len': 0, 'skipped_bytes': 0}"

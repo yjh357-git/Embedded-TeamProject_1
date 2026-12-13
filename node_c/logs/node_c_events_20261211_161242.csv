@@ -1,0 +1,4 @@
+time,t_ms,event,detail
+16:12:42,1271393,START,port=/dev/ttyAMA0 model=mlp inject=0.0
+16:12:42,1271404,IMU_FAIL,"OSError(121, 'Remote I/O error')"
+16:13:37,1327292,STOP,"link={'sent': 0, 'acked': 0, 'retransmit': 0, 'failed': 0, 'nack_rx': 0, 'nack_tx': 0, 'dup_rx': 0, 'rx': 0, 'hb_rx': 0} parser={'ok': 0, 'bad_checksum': 0, 'bad_len': 0, 'skipped_bytes': 0}"

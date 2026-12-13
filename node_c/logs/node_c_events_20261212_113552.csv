@@ -1,0 +1,4 @@
+time,t_ms,event,detail
+11:35:52,5569948,START,port=/dev/ttyAMA0 model=mlp inject=0.0
+11:35:52,5570064,IMU,MPU-9250 바이어스 교정 2초
+11:36:05,5583104,STOP,"link={'sent': 0, 'acked': 0, 'retransmit': 0, 'failed': 0, 'nack_rx': 0, 'nack_tx': 0, 'dup_rx': 0, 'rx': 0, 'hb_rx': 0, 'bad_checksum': 0, 'bad_type_length': 0}"

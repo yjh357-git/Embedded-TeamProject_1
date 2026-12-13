@@ -1,0 +1,7 @@
+time,t_ms,event,detail
+11:44:06,6064568,START,port=/dev/ttyAMA0 model=mlp inject=0.0
+11:44:07,6064674,IMU,MPU-9250 바이어스 교정 2초
+11:44:07,6064768,B_STATE,CALIB angle=0 pot=2062 — servo_cal.py 로 보정 필요
+11:44:07,6065270,L2,UP
+11:48:33,6330801,L2,"DOWN — 제스처 송신 중지, B 하트비트 3회 누락"
+11:51:17,6495548,STOP,"link={'sent': 0, 'acked': 0, 'retransmit': 0, 'failed': 0, 'nack_rx': 0, 'nack_tx': 0, 'dup_rx': 0, 'rx': 1275, 'hb_rx': 263, 'bad_checksum': 0, 'bad_type_length': 0}"
