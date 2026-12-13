@@ -1,21 +1,4 @@
 #!/usr/bin/env python3
-"""
-gesture_collect.py — 제스처 데이터 수집 (IMU-3)   ※ 수업 23_gesture_collect.py 와 대조해 부록 A에 기록
-  python3 gesture_collect.py --who hy --label idle  --reps 40
-  python3 gesture_collect.py --who hy --label shake --reps 40
-  python3 gesture_collect.py --who hy --label circle --reps 40
-  python3 gesture_collect.py --who hy --label tap   --reps 40
-  (팀원은 --who 에 본인 이니셜. 3명 모두 제공해야 조건 충족)
-
-동작 정의 (세 명이 똑같이 하도록 문서화)
-  idle   : 리모컨을 든 채 가만히, 또는 자연스럽게 조금 움직이기 (명령 아님)
-  shake  : 좌우로 빠르게 2~3회 흔들기
-  circle : 리모컨 끝으로 공중에 원 1개 그리기 (약 1초)
-  tap    : 리모컨을 아래로 짧게 '톡' 1회 내렸다 멈추기
-
-윈도우: 50 Hz × 1.5 s = 75 샘플, 각 샘플 [ax ay az(g, 보정) gx gy gz(dps, 바이어스 제거)]
-저장  : data/gestures/<who>/<label>_<번호>.npy  +  data/gestures/index.csv (메타데이터)
-"""
 import argparse
 import csv
 import json

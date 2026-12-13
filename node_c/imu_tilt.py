@@ -1,16 +1,4 @@
 #!/usr/bin/env python3
-"""
-imu_tilt.py — 상보필터 기울기각 추정 (IMU-6)
-  python3 imu_tilt.py              # 실시간 각도 표시 + CSV 저장 (Ctrl+C로 종료)
-  python3 imu_tilt.py --tau 0.5    # 시정수 바꿔 보기
-
-1) 시작 2초: 정지 상태 평균 → 자이로 바이어스 교정
-2) 가속도 보정: a_cal = (a_raw - offset) / scale   (imu_cal.json, 뒤집기 시험으로 구한 값)
-3) 가속도 각:  roll = atan2(ay, az),  pitch = atan2(-ax, sqrt(ay^2 + az^2))
-4) 상보필터:   angle = α·(angle + gyro·dt) + (1-α)·acc_angle
-   α = τ / (τ + dt)   (τ = 시정수, dt = 0.02 s)
-   → τ보다 빠른 변화는 자이로(노이즈 적음), 느린 변화는 가속도(드리프트 없음)를 믿는다
-"""
 import argparse
 import csv
 import json

@@ -1,14 +1,4 @@
 #!/usr/bin/env python3
-"""
-imu_check.py — Node C IMU 점검 + IMU-1/IMU-2 근거 데이터 수집
-  python3 imu_check.py            # 10초 측정
-  python3 imu_check.py --sec 60   # 60초 측정 (보고서용 dt 분포는 60초 이상 권장)
-
-IMU-1: WHO_AM_I 확인 → SLEEP 해제 → DLPF·샘플레이트·풀스케일 설정
-       → 0x3B부터 14바이트 버스트 리드 → 2의 보수 변환
-IMU-2: 50 Hz 고정 주기, '절대 시각' 기준으로 다음 샘플 시각을 잡음(오차 누적 없음)
-       → 실측 dt를 CSV로 저장하고 평균·표준편차·최대·99% 지점 출력
-"""
 import argparse
 import csv
 import statistics

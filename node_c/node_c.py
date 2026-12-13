@@ -1,18 +1,4 @@
 #!/usr/bin/env python3
-"""
-node_c/node_c.py — Node C 메인 (Interface/HMI)
-  python node_c.py                          # 실제 운전 (/dev/ttyAMA0 ↔ Node B UART2)
-  python node_c.py --port /dev/ttyAMA0 --inject 0.1   # 결함 주입하며 운전
-  python node_c.py --no-imu                 # IMU 없이 키보드로만 (시험용)
-
-기능
-  - IMU 50 Hz → 실시간 제스처 인식 → GESTURE 패킷 (ACK·재전송)
-  - B의 HEARTBEAT 감시: 3회 누락 → L2 DOWN → 제스처 송신 중지 + 경고 (팀 합의 동작)
-  - EVENT 수신 → 운영 통계 (클래스 분포·신뢰도·지연)
-  - tap   = 직전 분류를 '오분류'로 표시 → logs/corrections_*.csv (SEQ로 A 로그와 병합)
-  - circle = 누적 통계 출력
-  - 키보드 백업: s/c/t = shake/circle/tap 송신, x = 5초 송신 중단(L2 단선 모의), q = 종료
-"""
 import argparse
 import csv
 import os

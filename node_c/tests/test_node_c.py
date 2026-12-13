@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-"""PC 단위시험 (하드웨어 없이):  python tests/test_node_c.py  (node_c 폴더에서)
-  - 프로토콜: 인코딩 규격, 쪼개짐·붙음·쓰레기·체크섬 오류 → NACK
-  - 링크: ACK, ACK 유실 시 재전송, 중복 SEQ 처리, HEARTBEAT 단선 감지·복구
-  - 결함 주입 100패킷 × 10%: 검출률·오동작 (bitflip/bytedel/header) + cancel(체크섬 한계)
-"""
 import os
 import sys
 import time

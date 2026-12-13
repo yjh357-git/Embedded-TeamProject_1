@@ -1,4 +1,3 @@
-"""C -> B : out-of-range +60/-60 deg commands only (CAL_SET, existing packet)"""
 import os
 import sys
 import time

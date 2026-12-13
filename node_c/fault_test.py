@@ -1,16 +1,4 @@
 #!/usr/bin/env python3
-"""
-node_c/fault_test.py — 결함 주입 시험 (COM-5, 정량 목표: 손상 10%, 링크별 100패킷 이상,
-                       검출률 100%, 오동작 0건)
-  C 보드 혼자 (가짜 B를 같은 프로세스에서 실행, UART0↔UART2 점퍼 필요):
-    python fault_test.py --port /dev/ttyAMA0 --peer-port /dev/ttyAMA2 -n 100 -p 0.1
-  실제 B 상대로 (12/11):
-    python fault_test.py --port /dev/ttyAMA0 -n 100 -p 0.1
-  체크섬 한계 실험 (탐구 질문 Q8) — 합이 같아지게 두 바이트를 바꾸는 손상:
-    python fault_test.py --port /dev/ttyAMA0 --peer-port /dev/ttyAMA2 -n 100 -p 0.1 --modes cancel
-
-결과: logs/fault_test_*.json (+ 패킷별 CSV)
-"""
 import argparse
 import csv
 import json

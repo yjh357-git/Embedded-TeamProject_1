@@ -1,15 +1,4 @@
 #!/usr/bin/env python3
-"""
-gesture_train.py — 제스처 학습: k-NN 기준선 vs MLP (IMU-4)
-  ※ 수업 13_knn_posture.py / 24_gesture_train.py / mlp.py 와 대조해 부록 A에 기록
-  python3 gesture_train.py                    # 기본: 층화 무작위 분할 70/30
-  python3 gesture_train.py --exclude idle_004,idle_017   # 특정 샘플 빼고 재학습(튜닝 전후 비교)
-
-출력
-  models/gesture_model.npz      실시간 인식용 (표준화 μ·σ, MLP 가중치, k-NN 학습 데이터)
-  models/gesture_report.json    정확도·혼동행렬·추론시간·가장 헷갈린 쌍 → 보고서 6.3절 표
-  models/mlp_loss.csv           MLP 학습 손실 곡선
-"""
 import argparse
 import csv
 import glob

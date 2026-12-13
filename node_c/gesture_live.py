@@ -1,21 +1,4 @@
 #!/usr/bin/env python3
-"""
-node_c/gesture_live.py — 실시간 제스처 인식 (IMU-5)
-  ※ 출발 코드: 25_gesture_live.py (--th, 다수결)
-  단독 실행:
-    python gesture_live.py                 # 인식 결과 화면 출력
-    python gesture_live.py --idle-test 300 # idle 5분 오트리거 시험 (가만히 들고 있기)
-    python gesture_live.py --model knn     # k-NN 으로 비교
-
-판정 순서 (0.1초마다, 최근 1.5초 윈도우)
-  1) 움직임 게이트: 최근 윈도우 자이로 크기 최대 < GATE_DPS 이면 분류 생략(= idle)
-  2) 분류: 특징 → 표준화 → MLP(또는 k-NN) 확률
-  3) 확률 임계값: 최대 확률 < TH 이면 idle 취급
-  4) 다수결: 최근 VOTE_N 번 판정 중 같은 제스처가 VOTE_K 번 이상
-  5) cooldown: 확정 후 COOLDOWN 초 동안 새 확정 금지, 판정 기록 초기화
-  6) 재무장: 확정 후에는 최근 0.5 초 동안 움직임이 게이트 아래로 내려가야(동작 끝) 다시 인식
-     → 1초 넘게 이어지는 동작이 cooldown 뒤에 한 번 더 잡히는 중복 인식 방지
-"""
 import argparse
 import csv
 import os

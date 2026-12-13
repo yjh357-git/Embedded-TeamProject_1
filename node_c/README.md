@@ -14,7 +14,7 @@ IMU 제스처 리모컨(k-NN/MLP), IMU 기반 서보 보정, 운영 통계, 하�
 | node_c.py | 메인: 제스처 송신, EVENT 통계, L2 감시, 키 s/c/t/f/x/p/q | IMU-5 |
 | fault_test.py | 100패킷 결함 주입 시험 | COM-5 |
 | send60.py · range_test.py | 범위 밖 ±60° 지령 시험 | 부록 C-2 |
-| fake_b.py · tests/test_node_c.py | 가짜 Node B, PC 단위시험 | — |
+| tests/test_node_c.py | PC 단위시험 | — |
 | data/ · models/ · logs/ | 제스처 데이터, 학습 모델, 실행 로그 | — |
 | results/ | 그래프, 1차 보정 원본, 결함 주입 C–B 대조표, 제스처 보고서 | 6장 |
 

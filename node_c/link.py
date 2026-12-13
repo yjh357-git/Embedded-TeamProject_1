@@ -1,11 +1,3 @@
-"""
-common/link.py — 팀 공용 common/protocol.py(encode, Parser, Type) 위에서 동작 — UART 링크 (COM-2~5)
-  - 수신 스레드: 버퍼 → 헤더 동기화 → 체크섬 검사 (틀리면 NACK)
-  - ACK 필요 메시지: 300 ms 안에 ACK 없으면 최대 2회 재전송, NACK 받으면 즉시 재전송
-  - 같은 SEQ 재수신: 처리하지 않고 ACK만 다시 보냄
-  - HEARTBEAT 1초마다 송신, 상대 HEARTBEAT 3회 연속 누락 → 링크 DOWN
-  - FaultInjector: 송신 프레임에 비트 반전 / 바이트 삭제 / 헤더 손상 (COM-5)
-"""
 import random
 import threading
 import time

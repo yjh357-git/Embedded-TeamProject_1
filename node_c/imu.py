@@ -1,7 +1,3 @@
-"""
-node_c/imu.py — MPU-6050/9250 드라이버 + 상보필터 (IMU-1, IMU-6)
-  ※ 출발 코드: mpu6050.cpp, sensors.py (Day 07-1) → Python(smbus2)으로 옮김
-"""
 import json
 import math
 import os

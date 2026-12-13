@@ -1,25 +1,4 @@
 #!/usr/bin/env python3
-"""
-node_c/servo_cal.py — IMU 기반 서보 보정 (ACT-4, IMU-6)
-  출발 코드: 11_linreg_gd.py (Day 08) + mpu6050.cpp / sensors.py (Day 07-1)
-  공용 코드: common/protocol.py (팀 파일), common/link.py (ACK·재전송·HEARTBEAT), node_c/imu.py
-
-  실행 순서 (중요): 이 프로그램을 먼저 켠다 → 그다음 Node B 를 켠다
-                    (B는 부팅 3초 안에 C 하트비트가 없으면 FAULT 로 간다)
-    python servo_cal.py --axis yaw --sign -1   # 우리 팀: 게이트가 수평으로 회전
-    python servo_cal.py --axis pitch           # 게이트가 수직면에서 회전하는 경우
-    python servo_cal.py --dry-run              # 하드웨어 없이 계산 흐름만 시험
-
-  yaw 모드: 수평 회전은 중력 방향이 안 바뀌어 가속도(상보필터)로 잴 수 없다.
-            → 자이로 z 적분. 1500 µs 위치 = 0°, 측정 시작·끝 1500 µs 값 차이로 드리프트 선형 보정.
-            자이로 풀스케일 ±2000 dps (±250 dps 는 서보 회전 속도에서 포화됨 — 12/11 시험에서 확인)
-절차
-  1) CAL_SET 1100~1900 µs 9점 × 3회 (2회차는 내림차순 → 백래시 확인)
-  2) 각 점 1.0 s 정착 후 1.0 s 각도 평균
-  3) angle = slope·pulse + intercept : 경사하강법(학습률 실험) vs np.polyfit
-  4) CAL_COEF(×1000) 송신 → B 가 저장하고 IDLE 로 전이
-  5) 검증 5점(−30~+30°) 보정 전/후 RMSE (목표 ≤ 3°)
-"""
 import argparse
 import csv
 import json

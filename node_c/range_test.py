@@ -1,18 +1,4 @@
 #!/usr/bin/env python3
-"""
-node_c/range_test.py — 부록 C-2 '범위 밖 ±60° 지령' 시험 + 최종 보정 계수 복원
-  B 의 소프트웨어 각도 제한(ACT-2, ±40°)과 펄스 범위(1100~1900 µs) 검사가 동작하는지 확인한다.
-
-  순서: C(이 프로그램) 먼저 → "지금 Node B 를 켜세요" → B 실행   (B 가 이미 켜져 있으면 바로 진행)
-    python range_test.py
-  하는 일
-    1) CAL_SET 1500 µs (정상)            → 서보가 0° 근처로 이동해야 함
-    2) CAL_SET +60° 해당 펄스 (2131 µs)   → B 가 거부/제한하고 로그를 남겨야 함 (서보가 +40° 넘게 가면 안 됨)
-    3) CAL_SET −60° 해당 펄스 (834 µs)    → 동일
-    4) CAL_SET 1500 µs (복귀)
-    5) (--restore-coef 일 때만) CAL_COEF (93, −137132) 재전송 → 최종 계수로 B 를 되돌리고 IDLE 복귀
-  ※ 5) 를 안 하면 B 는 CALIB 로 남는다 → 시험 후 B 를 재시작하면 저장된 계수로 다시 시작.
-"""
 import argparse
 import os
 import sys
