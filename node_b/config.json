@@ -1,0 +1,17 @@
+{
+  "uart_a": "/dev/ttyAMA0",
+  "uart_c": "/dev/ttyAMA2",
+  "pwmchip": "auto",
+  "rgb_common_anode": false,
+  "sample_ms": 20,
+  "window": 5,
+  "deadzone": 160,
+  "up_is_low": true,
+  "right_is_high": true,
+  "light_min": 1000,
+  "confidence_min": 70,
+  "classes": ["펜", "종이", "건전지"],
+  "angles": [-40, 0, 40],
+  "dwell_ms": 1200,
+  "result_timeout_ms": 2000
+}
